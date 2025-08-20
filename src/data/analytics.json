@@ -1,0 +1,40 @@
+{
+  "salesMetrics": {
+    "totalRevenue": 293000,
+    "monthlyRevenue": 75000,
+    "quarterlyGrowth": 15.5,
+    "conversionRate": 23.4,
+    "averageDealSize": 48833,
+    "salesCycle": 45
+  },
+  "pipelineData": [
+    { "stage": "Discovery", "count": 8, "value": 180000 },
+    { "stage": "Qualified", "count": 5, "value": 125000 },
+    { "stage": "Proposal", "count": 3, "value": 95000 },
+    { "stage": "Negotiation", "count": 2, "value": 150000 },
+    { "stage": "Closed Won", "count": 4, "value": 293000 }
+  ],
+  "monthlyTrends": [
+    { "month": "Jan", "deals": 12, "revenue": 45000 },
+    { "month": "Feb", "deals": 15, "revenue": 52000 },
+    { "month": "Mar", "deals": 18, "revenue": 68000 },
+    { "month": "Apr", "deals": 14, "revenue": 41000 },
+    { "month": "May", "deals": 20, "revenue": 75000 },
+    { "month": "Jun", "deals": 16, "revenue": 58000 },
+    { "month": "Jul", "deals": 22, "revenue": 82000 },
+    { "month": "Aug", "deals": 19, "revenue": 75000 }
+  ],
+  "topPerformers": [
+    { "name": "Juan Pérez", "deals": 8, "revenue": 125000 },
+    { "name": "María García", "deals": 6, "revenue": 98000 },
+    { "name": "Carlos Rodríguez", "deals": 5, "revenue": 70000 }
+  ],
+  "leadSources": [
+    { "source": "Website", "count": 45, "percentage": 35 },
+    { "source": "Referrals", "count": 32, "percentage": 25 },
+    { "source": "Cold Calls", "count": 26, "percentage": 20 },
+    { "source": "Marketing", "count": 19, "percentage": 15 },
+    { "source": "Existing Clients", "count": 6, "percentage": 5 }
+  ]
+}
+

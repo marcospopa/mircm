@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "firstName": "Juan",
+    "lastName": "Pérez",
+    "email": "juan.perez@email.com",
+    "phone": "+1 (555) 123-4567",
+    "company": "Tech Solutions Inc.",
+    "position": "CEO",
+    "status": "active",
+    "createdAt": "2024-01-15T10:30:00Z",
+    "lastContact": "2024-08-15T14:20:00Z",
+    "notes": "Interesado en nuestros servicios de consultoría tecnológica"
+  },
+  {
+    "id": 2,
+    "firstName": "María",
+    "lastName": "García",
+    "email": "maria.garcia@innovate.com",
+    "phone": "+1 (555) 987-6543",
+    "company": "Innovate Corp",
+    "position": "CTO",
+    "status": "active",
+    "createdAt": "2024-02-20T09:15:00Z",
+    "lastContact": "2024-08-10T11:45:00Z",
+    "notes": "Evaluando soluciones de software empresarial"
+  },
+  {
+    "id": 3,
+    "firstName": "Carlos",
+    "lastName": "Rodríguez",
+    "email": "carlos.rodriguez@startup.io",
+    "phone": "+1 (555) 456-7890",
+    "company": "StartupHub",
+    "position": "Founder",
+    "status": "lead",
+    "createdAt": "2024-03-10T16:45:00Z",
+    "lastContact": "2024-08-18T09:30:00Z",
+    "notes": "Startup en fase de crecimiento, necesita escalabilidad"
+  },
+  {
+    "id": 4,
+    "firstName": "Ana",
+    "lastName": "López",
+    "email": "ana.lopez@enterprise.com",
+    "phone": "+1 (555) 321-0987",
+    "company": "Enterprise Solutions",
+    "position": "VP Marketing",
+    "status": "inactive",
+    "createdAt": "2024-01-05T13:20:00Z",
+    "lastContact": "2024-06-15T10:15:00Z",
+    "notes": "Proyecto pausado temporalmente"
+  },
+  {
+    "id": 5,
+    "firstName": "Roberto",
+    "lastName": "Martínez",
+    "email": "roberto.martinez@digital.com",
+    "phone": "+1 (555) 654-3210",
+    "company": "Digital Dynamics",
+    "position": "Product Manager",
+    "status": "active",
+    "createdAt": "2024-04-12T08:00:00Z",
+    "lastContact": "2024-08-19T15:30:00Z",
+    "notes": "Interesado en integración de APIs"
+  }
+]
+
